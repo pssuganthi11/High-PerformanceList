@@ -1,4 +1,20 @@
 @import "tailwindcss";
 
+.products{
+ background-color: rgb(111, 0, 255);
+ height: 50px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ border-radius: 10px;
+ color: white;
+ font-size: 20px;
+ font-weight: 600;
+box-shadow: 10px 10px 5px #382bacd4
 
+}
 
+.products:hover{
+    background-color: rgb(117, 86, 172);
+    font-size: 25px;
+}
